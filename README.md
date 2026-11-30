@@ -2,6 +2,8 @@
 
 Founder / PM experimenting with AI-assisted cultural interfaces, decision-support rituals, and community web toys.
 
+My personal agent, Murphy (OpenAI Dots), helps me keep track of priorities and follow through across work and everyday life.
+
 I use GPT for product planning and positioning, Codex to build and document projects, and Claude for day-to-day operations. I turn to Z.ai for a second look at interfaces and Chinese-language context, and to MiniMax to explore music, voice, and sound.
 
 ## Featured Projects
