@@ -26,7 +26,7 @@ An online fitting-room experience for NUDE that brings a familiar in-store decis
 
 ### The Prompt Sang Itself
 MiniMax Music 3.0 sang its own instructions. I turned that accident into an interactive listening project where you can hear the music and read the prompts that shaped it.  
-[Listen on Netlify](https://the-prompt-sang-itself.netlify.app/) · [Source code](https://github.com/Crystal32378/THE-PROMPT-SANG-ITSELF)
+[Listen on Netlify](https://the-prompt-sang-itself.netlify.app/) · [Watch the Netlify Community Showcase livestream](https://www.youtube.com/watch?v=Aw8xz7MbGH4) · [Source code](https://github.com/Crystal32378/THE-PROMPT-SANG-ITSELF)
 
 ### Hermes Penguin
 A Hermes Agent plugin that converts time zones and finds a window that fits the whole meeting across a distributed team. Four time zones, one penguin in command.  
