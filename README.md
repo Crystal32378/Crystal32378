@@ -20,14 +20,17 @@ My takeaway: let the coding agent change how you arrive at the poem, but keep th
 
 [Try the temple experience](https://draw-one-one.vercel.app/paper/arrival.html) · [Original project repository](https://github.com/Crystal32378/draw-one)
 
-### Truth Translator
-A static web toy that translates announcements, emails, PR language, and corporate-speak into plain human language.  
-Live demo: https://crystal32378.github.io/truth-translator/
+### NUDE Private Fitting Room
+An online fitting-room experience for NUDE that brings a familiar in-store decision online: seeing how a lingerie style looks before choosing what to buy.  
+[NUDE official store](https://www.nude4underwear.com/)
 
-### Cinephile Radar
-A cinephile watchlist tracker for major film awards and festival winners, with 300+ draft film entries and an active Taiwan / Hong Kong / China title-verification plan.  
-Built as a static community tool, with ZCode support for title verification planning.  
-Live demo: https://crystal32378.github.io/cinephile-radar/
+### The Prompt Sang Itself
+MiniMax Music 3.0 sang its own instructions. I turned that accident into an interactive listening project where you can hear the music and read the prompts that shaped it.  
+[Listen on Netlify](https://the-prompt-sang-itself.netlify.app/) · [Source code](https://github.com/Crystal32378/THE-PROMPT-SANG-ITSELF)
+
+### Hermes Penguin
+A Hermes Agent plugin that converts time zones and finds a window that fits the whole meeting across a distributed team. Four time zones, one penguin in command.  
+[Hermes Marketplace](https://hermes-agent.nousresearch.com/marketplace/penguin) · [Source code](https://github.com/Crystal32378/hermes-penguin)
 
 ## Private / In-progress Experiments
 
