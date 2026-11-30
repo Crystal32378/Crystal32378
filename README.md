@@ -2,7 +2,7 @@
 
 Founder / PM experimenting with AI-assisted cultural interfaces, decision-support rituals, and community web toys.
 
-I use GPT for product planning, positioning, and strategic framing; Codex for implementation, documentation, and repo workflows; and ZCode / GLM-5.2 for UI review, Chinese-language context review, and data-verification planning.
+I use GPT for product planning and positioning, Codex to build and document projects, and Claude for day-to-day operations. I turn to Z.ai for a second look at interfaces and Chinese-language context, and to MiniMax to explore music, voice, and sound.
 
 ## Featured Projects
 
